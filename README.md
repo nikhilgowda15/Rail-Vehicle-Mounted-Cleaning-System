@@ -22,7 +22,11 @@ A prototype designed to demonstrate a safer and more efficient approach to railw
 The Arduino controls the movement of the prototype and coordinates the connected components to demonstrate the cleaning mechanism.
 
 Project Team
-Add team members' names here.
+1.Chandana M-53
+2.Cheryl M-54
+3.Akshay M-55
+4.Nikhil Gowda M-56
+
 
  Project Status
 Chassis and wheels completed.
